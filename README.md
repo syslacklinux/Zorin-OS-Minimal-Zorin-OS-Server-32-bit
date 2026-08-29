@@ -26,9 +26,21 @@ For 64 bit Variant https://github.com/syslacklinux/Zorin-OS-Minimal-Zorin-OS-Ser
 
 10 Reboot
 
-11 You can continue without gui or install other desktop environment or window manager you like
+11 Remove GNOME Software and flatpak sudo apt remove --purge gnome-software flatpak
 
-12 If you are installing Any Desktop Environment You Like Change Desktop Background From Default to Wallpapers From Zorin OS that available on /usr/share/backgrounds by right click then change wallpaper then change Default to Wallpapers From Zorin OS that available on /usr/share/backgrounds
+12 You May Stop The Services Of Snap sudo systemctl stop snapd sudo systemctl disable snapd
+
+Purge Snapd (Recommended) sudo apt purge snapd
+
+Clean Up Leftover Directories rm -rf ~/snap sudo rm -rf /var/snap /var/lib/snapd /var/cache/snapd
+
+Autoremove sudo apt autoremove
+
+System Updates: Zorin OS may reinstall Snapd during major upgrades. To prevent this, you can block Snapd from being reinstalled: sudo apt-mark hold snapd
+
+13 You can continue without gui or install other desktop environment or window manager you like
+
+If you are installing Any Desktop Environment You Like Change Desktop Background From Default to Wallpapers From Zorin OS that available on /usr/share/backgrounds by right click then change wallpaper then change Default to Wallpapers From Zorin OS that available on /usr/share/backgrounds
 
 # To Install Zorin OS Server 32 Bit
 1 Download Zorin OS 15 Lite iso https://sourceforge.net/projects/zorin-os/files/15/Zorin-OS-15.3-Lite-32-bit.iso/download
@@ -53,7 +65,9 @@ For 64 bit Variant https://github.com/syslacklinux/Zorin-OS-Minimal-Zorin-OS-Ser
 
 10 Reboot
 
-11 Then install any server apps like apache or similar
+11 Remove Remove GNOME Software only and keep flatpak and snap sudo apt remove --purge gnome-software
+
+12 Then install any server apps like apache or similar
 
 If you Prefer Server with GUI
 
