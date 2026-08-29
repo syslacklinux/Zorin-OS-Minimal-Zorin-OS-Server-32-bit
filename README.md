@@ -1,0 +1,1 @@
+# Zorin-OS-Minimal-Zorin-OS-Server-32-bit
