@@ -42,8 +42,6 @@ Then reboot
 
 13 You can continue without gui or install other desktop environment or window manager you like
 
-If you are installing Any Desktop Environment You Like Change Desktop Background From Default to Wallpapers From Zorin OS that available on /usr/share/backgrounds by right click then change wallpaper then change Default to Wallpapers From Zorin OS that available on /usr/share/backgrounds
-
 # To Install Zorin OS Server 32 Bit
 1 Download Zorin OS 15 Lite iso https://sourceforge.net/projects/zorin-os/files/15/Zorin-OS-15.3-Lite-32-bit.iso/download
 
