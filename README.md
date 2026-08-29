@@ -14,7 +14,7 @@ For 64 bit Variant https://github.com/syslacklinux/Zorin-OS-Minimal-Zorin-OS-Ser
 
 5 ctrl alt f3 then login on tty3
 
-6 Run the purge command to delete the package and its configuration files
+6 Run sudo apt update then run purge command to delete the package and its configuration files
   sudo apt remove --purge zorin-os-lite-desktop xfce4 xfce4-goodies
 
 7 Clean up remaining orphan dependencies by running sudo apt autoremove --purge
@@ -41,7 +41,7 @@ For 64 bit Variant https://github.com/syslacklinux/Zorin-OS-Minimal-Zorin-OS-Ser
 
 5 ctrl alt f3 then login on tty3
 
-6 Run the purge command to delete the package and its configuration files
+6 Run sudo apt update then run purge command to delete the package and its configuration files
   sudo apt remove --purge zorin-os-lite-desktop xfce4 xfce4-goodies
 
 7 Clean up remaining orphan dependencies by running sudo apt autoremove --purge
