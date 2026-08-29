@@ -38,6 +38,8 @@ Autoremove sudo apt autoremove
 
 System Updates: Zorin OS may reinstall Snapd during major upgrades. To prevent this, you can block Snapd from being reinstalled: sudo apt-mark hold snapd
 
+Then reboot
+
 13 You can continue without gui or install other desktop environment or window manager you like
 
 If you are installing Any Desktop Environment You Like Change Desktop Background From Default to Wallpapers From Zorin OS that available on /usr/share/backgrounds by right click then change wallpaper then change Default to Wallpapers From Zorin OS that available on /usr/share/backgrounds
